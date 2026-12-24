@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.properties
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
